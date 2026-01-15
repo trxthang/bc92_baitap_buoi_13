@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài tập JS Buổi 5</title>
+</head>
+<body>
+
+<h1>BÀI TẬP JS BUỔI 5</h1>
+
+<hr>
+
+<h2>BÀI 1: TÍNH THUẾ THU NHẬP CÁ NHÂN</h2>
+
+<p>Họ tên:</p>
+<input id="name">
+
+<p>Tổng thu nhập năm (VNĐ):</p>
+<input id="income" type="number">
+
+<p>Số người phụ thuộc:</p>
+<input id="depend" type="number">
+
+<br><br>
+<button onclick="tinhThue()">Tính thuế</button>
+
+<p id="resultTax"></p>
+
+<hr>
+
+<h2>BÀI 2: TÍNH TIỀN CÁP</h2>
+
+<p>Mã khách hàng:</p>
+<input id="customerId">
+
+<p>Loại khách hàng:</p>
+<select id="type" onchange="toggleConnection()">
+    <option value="home">Nhà dân</option>
+    <option value="business">Doanh nghiệp</option>
+</select>
+
+<p id="connectBox" style="display:none;">
+    Số kết nối:
+    <input id="connection" type="number">
+</p>
+
+<p>Số kênh cao cấp:</p>
+<input id="channel" type="number">
+
+<br><br>
+<button onclick="tinhCap()">Tính tiền cáp</button>
+
+<p id="resultCable"></p>
+
+<hr>
+
+
+<script src="main.js"></script>
+
+</body>
+</html>
